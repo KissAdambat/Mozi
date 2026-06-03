@@ -1,0 +1,15 @@
+﻿<Window x:Class="Mozi.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Mozi" Height="350" Width="525">
+    <Grid>
+        <DataGrid x:Name="FilmDataGrid" AutoGenerateColumns="True" IsReadOnly="True" 
+                  SelectionMode="Single" SelectionUnit="FullRow" Margin="10" />
+        <Button x:Name="ExitButton" Content="Kilépés" HorizontalAlignment="Left" 
+                VerticalAlignment="Bottom" Width="75" Margin="10" Click="ExitButton_Click" />
+        <Button x:Name="TicketsSoldButton" Content="Eladott jegyek száma" HorizontalAlignment="Center" 
+                VerticalAlignment="Bottom" Width="150" Margin="10" Click="TicketsSoldButton_Click" />
+        <Button x:Name="MostExpensiveFilmButton" Content="Legdrágább film" HorizontalAlignment="Right" 
+                VerticalAlignment="Bottom" Width="150" Margin="10" Click="MostExpensiveFilmButton_Click" />
+    </Grid>
+</Window>
